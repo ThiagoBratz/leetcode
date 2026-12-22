@@ -11,6 +11,7 @@ Minhas soluções de problemas do [LeetCode](https://leetcode.com/) em Python, o
 | 2235 | [Add Two Integers](https://leetcode.com/problems/add-two-integers/) | Easy | Funções, parâmetros e `return` | [Python](Python3/Easy/2235_add_two_integers.py) |
 | 2236 | [Root Equals Sum of Children](https://leetcode.com/problems/root-equals-sum-of-children/) | Easy | Árvores binárias, acesso a atributos | [Python](Python3/Easy/2236_root_equals_sum_of_children.py) |
 | 2520 | [Count the Digits That Divide a Number](https://leetcode.com/problems/count-the-digits-that-divide-a-number/) | Easy | Laço `while`, resto e divisão inteira | [Python](Python3/Easy/2520_count_the_digits_that_divide_a_number.py) |
+| 2544 | [Alternating Digit Sum](https://leetcode.com/problems/alternating-digit-sum/) | Easy | Laço `while`, resto e divisão inteira, alternância de sinal | [Python](Python3/Easy/2544_alternating_digit_sum.py) |
 
 ## Organização
 
